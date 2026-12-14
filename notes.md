@@ -9,3 +9,4 @@
 - Tests do not cover edge cases
 
 ## Day 10 local scratch
+- Day 30 check
